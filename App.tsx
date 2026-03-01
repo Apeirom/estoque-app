@@ -13,7 +13,7 @@ import { Produto, carregarEstoque, adicionarProduto, realizarVenda, deletarProdu
 const formatMoney = (val: number) => `R$ ${val.toFixed(2).replace('.', ',')}`;
 
 // --- NOVA ORDEM DEFINIDA ---
-const ORDEM_TAMANHOS = ['PP', 'P', 'M', 'G', 'GG', 'EG', 'EGG', 'XG', 'G1', 'G2', 'G3', 'G4'];
+const ORDEM_TAMANHOS = ['16', 'PP', 'P', 'M', 'G', 'GG', 'EG', 'EGG', 'XG', 'G1', 'G2', 'G3', 'G4'];
 
 export default function App() {
   const [estoque, setEstoque] = useState<Produto[]>([]);

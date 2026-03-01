@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, ScrollView, Keyboard } from 'react-native';
 
-const TAMANHOS = ['PP', 'P', 'M', 'G', 'EG', 'EGG', 'XG', 'G1', 'G2', 'G3', 'G4'];
+const TAMANHOS = ['16', 'PP', 'P', 'M', 'G', 'GG', 'EG', 'EGG', 'XG', 'G1', 'G2', 'G3', 'G4'];
 
 interface Props {
   // Agora recebe preço também
