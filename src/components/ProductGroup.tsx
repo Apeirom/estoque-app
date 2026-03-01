@@ -11,7 +11,7 @@ interface Props {
   onDelete: (item: Produto) => void;
 }
 
-const ORDEM_TAMANHOS = ['PP', 'P', 'M', 'G', 'GG', 'EG', 'EGG', 'XG', 'G1', 'G2', 'G3', 'G4'];
+const ORDEM_TAMANHOS = ['16', 'PP', 'P', 'M', 'G', 'GG', 'EG', 'EGG', 'XG', 'G1', 'G2', 'G3', 'G4'];;
 
 // Helper para formatar moeda
 const formatMoney = (val: number) => `R$ ${val.toFixed(2).replace('.', ',')}`;
